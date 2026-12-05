@@ -1,12 +1,12 @@
-# Hi, I'm Felipe! 👋
+# Olá, eu sou o Felipe! 👋
 
-## About me
+## Sobre mim
 
-I'm a Brazilian Computer Science student at the Federal University of Piauí (UFPI), currently studying the full-stack JavaScript ecosystem through The Odin Project and freeCodeCamp curricula, eager to work in software development and AI in the future.
+Sou estudante brasileiro de Ciência da Computação na Universidade Federal do Piauí (UFPI), atualmente estudando o ecossistema JavaScript full-stack pelos currículos do The Odin Project e freeCodeCamp, com grande interesse em atuar nas áreas de desenvolvimento de software e Inteligência Artificial no futuro.
 
-I'm currently in my 3rd semester, and I enjoy studying software architecture, best practices, Clean Architecture, SOLID, DRY, OOP, and other software engineering concepts.
+Atualmente estou no 3º período e gosto de estudar arquitetura de software, boas práticas, Clean Architecture, SOLID, DRY, Programação Orientada a Objetos (POO) e outros conceitos de engenharia de software.
 
-## Technologies
+## Tecnologias
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -20,20 +20,20 @@ I'm currently in my 3rd semester, and I enjoy studying software architecture, be
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-## Currently Learning
+## Estudando atualmente
 
-- Advanced JavaScript concepts
-- Computer Architecture
-- Databases
-- Graphs theory & algorithmns
+- Conceitos avançados de JavaScript
+- Arquitetura de Computadores
+- Bancos de Dados
+- Teoria dos Grafos e Algoritmos
 
-## Goals to the future
+## Objetivos futuros
 
-- Build useful open-source projects
-- Deepen my Computer Science fundamentals
-- Land a software development internship / role
+- Construir projetos open-source úteis
+- Aprofundar meus fundamentos em Ciência da Computação
+- Conquistar um estágio ou vaga em desenvolvimento de software
 
-## Contact
+## Contato
 
 - [LinkedIn](https://www.linkedin.com/in/felipe-nascimento-aguiar-144b89432/)
 - [Instagram](https://www.instagram.com/fnafelipee/)
