@@ -4,7 +4,7 @@
 
 Sou estudante brasileiro de Ciência da Computação na Universidade Federal do Piauí (UFPI), atualmente estudando o ecossistema JavaScript full-stack pelos currículos do The Odin Project e freeCodeCamp, com grande interesse em atuar nas áreas de desenvolvimento de software com IA integrada no futuro.
 
-Atualmente estou no 3º período e gosto de estudar arquitetura de software, boas práticas, Clean Architecture, SOLID, DRY, Programação Orientada a Objetos (POO) e outros conceitos de engenharia de software.
+Atualmente estou no 3º período e gosto de temas como arquitetura de software, boas práticas, Clean Architecture, SOLID, DRY, Programação Orientada a Objetos (POO) e outros conceitos de engenharia de software.
 
 ## Tecnologias
 
@@ -35,6 +35,6 @@ Atualmente estou no 3º período e gosto de estudar arquitetura de software, boa
 
 ## Contato
 
-- [LinkedIn](https://www.linkedin.com/in/felipe-nascimento-aguiar-144b89432/)
+- [Linkedin](https://www.linkedin.com/in/felipe-aguiar-fna/)
 - [Instagram](https://www.instagram.com/fnafelipee/)
 - [GitHub](https://github.com/fnafelipe)
