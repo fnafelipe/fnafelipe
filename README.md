@@ -2,7 +2,7 @@
 
 ## Sobre mim
 
-Sou estudante brasileiro de Ciência da Computação na Universidade Federal do Piauí (UFPI), atualmente estudando o ecossistema JavaScript full-stack pelos currículos do The Odin Project e freeCodeCamp, com grande interesse em atuar nas áreas de desenvolvimento de software e Inteligência Artificial no futuro.
+Sou estudante brasileiro de Ciência da Computação na Universidade Federal do Piauí (UFPI), atualmente estudando o ecossistema JavaScript full-stack pelos currículos do The Odin Project e freeCodeCamp, com grande interesse em atuar nas áreas de desenvolvimento de software com IA integrada no futuro.
 
 Atualmente estou no 3º período e gosto de estudar arquitetura de software, boas práticas, Clean Architecture, SOLID, DRY, Programação Orientada a Objetos (POO) e outros conceitos de engenharia de software.
 
